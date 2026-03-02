@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agloop-mcp"
+version = "0.1.0"
+description = "AgLoop MCP Server — Agent introspection tools for VS Code Copilot custom agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "AgLoop" }]
+keywords = ["mcp", "agloop", "copilot", "agent", "introspection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = ["mcp>=1.9.0"]
+
+[project.scripts]
+agloop-mcp = "agloop_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/zebbern/agloop-mcp"
+Repository = "https://github.com/zebbern/agloop-mcp"
+Issues = "https://github.com/zebbern/agloop-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agloop_mcp"]
